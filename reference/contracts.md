@@ -37,7 +37,11 @@ between releases. lpTOKEN.fun lists its contracts on every supported chain at
 
 ## Legacy: Building NFTs
 
-Building NFTs are legacy assets. Their migration into Factory NFTs ended on November 30, 2026.
+Building NFTs are legacy assets. Until November 30, 2026, holders could migrate them into
+Factory NFTs. Each Building counted at the full HUNT it was minted with: 1,000 HUNT for a Main
+Building and 100 HUNT for a Mini Building. Holders added HUNT to reach whole Factory NFTs.
+Migration did not burn Buildings or take out the HUNT behind them. The team funded it with HUNT,
+and the Factory NFTs were minted on Ethereum at the current NAV.
 
 | Contract | Network | Standard | Address |
 | --- | --- | --- | --- |
