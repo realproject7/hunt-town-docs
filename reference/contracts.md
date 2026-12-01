@@ -31,14 +31,13 @@ links in [Links & Resources](links.md) before transacting.
 
 ## Product contracts
 
-Contracts that the apps call for payments, swaps and migrations are shown in each app, and
-can change between releases. lpTOKEN.fun lists its contracts on every supported chain at
+Contracts that the apps call for payments and swaps are shown in each app, and can change
+between releases. lpTOKEN.fun lists its contracts on every supported chain at
 [lptoken.fun/contracts](https://lptoken.fun/contracts).
 
 ## Legacy: Building NFTs
 
-Building NFTs are legacy assets. Holders can migrate them into Factory NFTs. See
-[Migrating Buildings](../factory-nft/migrating-buildings.md).
+Building NFTs are legacy assets. Their migration into Factory NFTs ended on November 30, 2026.
 
 | Contract | Network | Standard | Address |
 | --- | --- | --- | --- |

@@ -83,10 +83,6 @@ Town this is frequently HUNT.
 HUNT. The team holds it, and it has no special rights. See
 [The NAV Vault](../factory-nft/nav-vault.md).
 
-**Top-up**: the HUNT a holder adds when migrating Buildings, so that their value reaches
-whole Factory NFTs. It is never refunded. See
-[Migrating Buildings](../factory-nft/migrating-buildings.md).
-
 **x402**: the standard that uses HTTP `402 Payment Required` as a real payment handshake;
 h402's foundation.
 
@@ -95,8 +91,8 @@ h402's foundation.
 **Building NFT**: Hunt Town's earlier HUNT-backed NFTs. A **Main Building** (Ethereum,
 ERC-721) holds 1,000 HUNT in the Town Hall contract, released when the Building is burned
 after it unlocks. A **Mini Building** (Base, ERC-1155) was minted with 100 HUNT through Mint
-Club. Holders can migrate them into Factory NFTs. See
-[Migrating Buildings](../factory-nft/migrating-buildings.md).
+Club. Migration into Factory NFTs ended on November 30, 2026. See
+[Contracts & Addresses](contracts.md).
 
 **Town Hall**: the Ethereum contract that holds the 1,000 HUNT behind each Main Building and
-records when each one unlocks. See [Migrating Buildings](../factory-nft/migrating-buildings.md).
+records when each one unlocks. See [Contracts & Addresses](contracts.md).

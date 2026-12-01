@@ -7,7 +7,6 @@
 - **Factory NFT:** [hunt.town/factory](https://hunt.town/factory) ·
   your holdings: [hunt.town/my-factories](https://hunt.town/my-factories) ·
   donors: [hunt.town/donors](https://hunt.town/donors) ·
-  migrate Buildings: [hunt.town/migrate](https://hunt.town/migrate) ·
   [OpenSea](https://opensea.io/item/ethereum/0x961eA6C51c185958b1A11ad8335046988D1B5734/0)
 - **GitHub:** [github.com/Steemhunt/hunt-town](https://github.com/Steemhunt/hunt-town)
 - **News / blog:** [news.hunt.town](https://news.hunt.town)
