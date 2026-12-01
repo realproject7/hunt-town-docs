@@ -11,7 +11,6 @@
 * [Overview](factory-nft/overview.md)
 * [Mint & Burn](factory-nft/mint-and-burn.md)
 * [The NAV Vault](factory-nft/nav-vault.md)
-* [Migrating Buildings](factory-nft/migrating-buildings.md)
 
 ## HUNT
 

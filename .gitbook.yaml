@@ -8,8 +8,9 @@ structure:
 # GitBook applies these only when the old path no longer resolves.
 redirects:
   hunt-town/studio-model: hunt-town/factory-model.md
-  hunt/building-nfts: factory-nft/migrating-buildings.md
-  token/building-nfts: factory-nft/migrating-buildings.md
+  hunt/building-nfts: reference/contracts.md
+  token/building-nfts: reference/contracts.md
+  factory-nft/migrating-buildings: reference/contracts.md
   token/hunt: hunt/hunt-erc20.md
   token/hunt-backed-project-tokens: co-op/trading.md
   how/launch-a-project-token: co-op/launch-a-project-token.md
