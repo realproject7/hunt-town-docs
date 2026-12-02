@@ -29,8 +29,8 @@ across Ethereum and Base is in [Supply & Distribution](supply.md).
 
 | Network | Address |
 | --- | --- |
-| Ethereum (HUNT) | `0x9AAb071B4129B083B01cB5A0Cb513Ce7ecA26fa5` |
-| Base (HUNT, bridged) | `0x37f0c2915CeCC7e977183B8543Fc0864d03E064C` |
+| Ethereum (HUNT) | [`0x9AAb071B4129B083B01cB5A0Cb513Ce7ecA26fa5`](https://etherscan.io/address/0x9AAb071B4129B083B01cB5A0Cb513Ce7ecA26fa5) |
+| Base (HUNT, bridged) | [`0x37f0c2915CeCC7e977183B8543Fc0864d03E064C`](https://basescan.org/address/0x37f0c2915CeCC7e977183B8543Fc0864d03E064C) |
 
 See [Base HUNT (Bridged)](base-hunt.md) for bridge details,
 [Contracts & Addresses](../reference/contracts.md) for the full list, and
